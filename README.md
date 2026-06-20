@@ -11,6 +11,8 @@
     <a href="https://app.eveflipper.com"><strong>Launch the web app</strong></a>
     ·
     <a href="https://github.com/ilyaux/Eve-flipper/releases/latest">Download desktop build</a>
+    ·
+    <a href="README.zh-CN.md">简体中文</a>
   </p>
 
  <p>
